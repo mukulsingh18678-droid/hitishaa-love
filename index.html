@@ -1,0 +1,709 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Hitishaa ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+:root {
+ --pink:#ff78b7;
+ --light:#ffd6eb;
+ --purple:#a78bfa;
+ --dark:#10091e;
+ --card:#21152f;
+ --white:#fff3fa;
+}
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+
+body{
+ margin:0;
+ font-family:'DM Sans',sans-serif;
+ background:radial-gradient(ellipse at top,#402050 0%,#170d29 45%,#090612 100%);
+ color:var(--white);
+ overflow-x:hidden;
+}
+
+h1,h2,h3{
+ font-family:'Playfair Display',serif;
+}
+
+button{
+ cursor:pointer;
+ font-family:inherit;
+}
+
+#intro{
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ padding:25px;
+ text-align:center;
+}
+
+.intro-content{max-width:550px}
+
+.envelope{
+ font-size:105px;
+ display:inline-block;
+ animation:float 2.5s ease-in-out infinite;
+ filter:drop-shadow(0 0 25px #ff78b788);
+}
+
+@keyframes float{
+ 50%{transform:translateY(-15px) rotate(3deg)}
+}
+
+.intro-content h1{
+ font-size:clamp(38px,9vw,65px);
+ color:#ffacd5;
+ margin:15px 0;
+}
+
+.intro-content p{
+ color:#e6cde8;
+ line-height:1.8;
+}
+
+.primary-btn{
+ border:1px solid #ffacd5;
+ background:linear-gradient(120deg,#ff5ba8,#9c5bdb);
+ color:white;
+ border-radius:40px;
+ padding:15px 30px;
+ font-size:15px;
+ font-weight:700;
+ box-shadow:0 0 25px #ec69ae55;
+ margin-top:20px;
+ transition:.3s;
+}
+
+.primary-btn:hover{transform:scale(1.06)}
+
+#website{display:none}
+
+header{
+ padding:22px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:12px;
+ border-bottom:1px solid #ffffff15;
+}
+
+.logo{
+ color:#ffacd5;
+ font-family:'Playfair Display',serif;
+ font-size:24px;
+}
+
+nav{display:flex;gap:17px;flex-wrap:wrap}
+
+nav a{
+ color:#f5d9ed;
+ text-decoration:none;
+ font-size:12px;
+}
+
+.hero{
+ text-align:center;
+ padding:100px 20px 80px;
+}
+
+.eyebrow{
+ color:var(--pink);
+ letter-spacing:4px;
+ font-size:11px;
+ font-weight:700;
+}
+
+.hero h1{
+ font-size:clamp(43px,9vw,78px);
+ line-height:1.12;
+ margin:20px 0;
+ color:#ffc1e0;
+}
+
+.hero h1 span{color:#c4a4ff}
+
+.hero p{
+ max-width:550px;
+ margin:0 auto;
+ line-height:1.9;
+ color:#e0cce8;
+}
+
+.hero-icon{
+ font-size:45px;
+ margin-bottom:15px;
+}
+
+section.content{
+ max-width:1050px;
+ margin:auto;
+ padding:55px 22px;
+}
+
+.section-heading{text-align:center;margin-bottom:35px}
+
+.section-heading h2{
+ font-size:clamp(30px,5vw,43px);
+ color:#ffb4d9;
+ margin:12px 0;
+}
+
+.section-heading p{color:#cbb9d6;line-height:1.7}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:18px;
+}
+
+.card{
+ background:linear-gradient(145deg,#30203fdd,#1a1129ee);
+ border:1px solid #ffacd526;
+ border-radius:23px;
+ padding:25px;
+ box-shadow:0 12px 40px #0003;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+ border-color:#ffacd566;
+}
+
+.card .emoji{font-size:34px}
+
+.card h3{color:#ffc0df;font-size:23px}
+
+.card p{
+ color:#d8c9e0;
+ font-size:14px;
+ line-height:1.85;
+}
+
+.tag{
+ display:inline-block;
+ background:#ff78b71c;
+ color:#ffacd5;
+ padding:7px 12px;
+ border-radius:30px;
+ font-size:11px;
+}
+
+.tip{
+ border-left:3px solid var(--pink);
+ padding:13px 17px;
+ background:#ff78b710;
+ border-radius:0 12px 12px 0;
+ margin-top:15px;
+ color:#f4d9ed;
+ font-size:13px;
+ line-height:1.8;
+}
+
+.song{
+ display:flex;
+ align-items:center;
+ gap:14px;
+ border-bottom:1px solid #ffffff16;
+ padding:16px 0;
+}
+
+.song-icon{
+ width:45px;height:45px;
+ background:#ff78b722;
+ border-radius:14px;
+ display:grid;
+ place-items:center;
+ font-size:20px;
+}
+
+.song-info{flex:1;text-align:left}
+
+.song-info strong{color:#ffcee5;font-size:14px}
+.song-info small{display:block;color:#bca9c8;margin-top:5px}
+
+.song a{
+ color:#ff9dce;
+ text-decoration:none;
+ font-size:12px;
+}
+
+.letter{
+ background:linear-gradient(145deg,#392345,#21142e);
+ border:1px solid #ffacd555;
+ border-radius:28px;
+ padding:35px;
+ max-width:760px;
+ margin:auto;
+ text-align:left;
+ box-shadow:0 0 50px #d35b9b15;
+}
+
+.letter h2{
+ color:#ffacd5;
+ text-align:center;
+ font-size:32px;
+}
+
+.letter p{
+ color:#e8d6ec;
+ line-height:2;
+ font-size:15px;
+}
+
+.letter .signature{
+ text-align:right;
+ color:#ffacd5;
+ font-family:'Playfair Display',serif;
+ font-size:22px;
+}
+
+.love-button{
+ display:block;
+ margin:25px auto;
+ background:#ff78b7;
+ color:#270d24;
+ border:0;
+ border-radius:30px;
+ padding:15px 25px;
+ font-weight:700;
+}
+
+#surprise{
+ display:none;
+ text-align:center;
+ padding:30px;
+ color:#ffc3df;
+ font-family:'Playfair Display',serif;
+ font-size:25px;
+ line-height:1.7;
+}
+
+footer{
+ text-align:center;
+ padding:55px 20px;
+ color:#c7a9d4;
+ border-top:1px solid #ffffff15;
+}
+
+.heart{
+ position:fixed;
+ top:-30px;
+ pointer-events:none;
+ z-index:10;
+ animation:fall linear forwards;
+}
+
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(360deg);opacity:0}
+}
+
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center;gap:12px}
+ .hero{padding:75px 20px}
+ .letter{padding:23px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<div id="intro">
+ <div class="intro-content">
+  <div class="envelope">💌</div>
+  <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+  <h1>Hey Hitishaa!</h1>
+  <p>
+   I know these days can sometimes be uncomfortable.
+   So I made something special for you.
+   A little corner of the internet filled with care,
+   smiles and lots of love.
+  </p>
+  <button class="primary-btn" onclick="openWebsite()">
+   Open Your Little World 💗
+  </button>
+  <p style="font-size:12px;margin-top:25px">
+   Made with love, especially for my strong baby girl.
+  </p>
+ </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="website">
+
+<header>
+ <div class="logo">♡ Hitishaa's World</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#food">Food</a>
+  <a href="#care">Care</a>
+  <a href="#music">Music</a>
+  <a href="#letter">Love Letter</a>
+ </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+ <div class="hero-icon">🌙💗</div>
+ <div class="eyebrow">A WORLD MADE JUST FOR YOU</div>
+ <h1>My Strong<br><span>Baby Girl.</span></h1>
+ <p>
+  Hi Hitishaa! ❤️<br>
+  First of all, take a deep breath.
+  You are doing amazing, and I hope this little
+  website makes your day a little brighter.
+  Today is about YOU.
+ </p>
+ <button class="primary-btn"
+ onclick="document.getElementById('food').scrollIntoView()">
+  Let's Take Care of You 🌷
+ </button>
+</div>
+
+<!-- FOOD -->
+<section class="content" id="food">
+ <div class="section-heading">
+  <div class="eyebrow">NOURISH YOURSELF</div>
+  <h2>A Little Food Love 🥗</h2>
+  <p>Some nourishing and comforting food ideas for you.</p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <div class="emoji">🍌</div>
+   <h3>Bananas</h3>
+   <p>A convenient snack with potassium and vitamin B6.</p>
+   <span class="tag">Easy snack</span>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🥬</div>
+   <h3>Green Vegetables</h3>
+   <p>Spinach and other greens provide iron and folate.</p>
+   <span class="tag">Nourishing</span>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🥜</div>
+   <h3>Nuts & Seeds</h3>
+   <p>Almonds, walnuts and seeds provide healthy fats and minerals.</p>
+   <span class="tag">Little energy boost</span>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🍲</div>
+   <h3>Warm Soup</h3>
+   <p>A cozy, hydrating and comforting meal.</p>
+   <span class="tag">Comfort food</span>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🍓</div>
+   <h3>Fresh Fruits</h3>
+   <p>Enjoy oranges, berries and other fruits for vitamins and fibre.</p>
+   <span class="tag">Fresh & colourful</span>
+  </div>
+
+  <div class="card">
+   <div class="emoji">🍫</div>
+   <h3>A Little Chocolate</h3>
+   <p>Enjoy some chocolate if you like it. You deserve a little treat!</p>
+   <span class="tag">Sweet happiness</span>
+  </div>
+ </div>
+ <div class="tip">
+  💧 Little reminder: Drink water regularly and eat meals that
+  make you feel good. You don't need a strict food routine.
+ </div>
+</section>
+
+<!-- CARE -->
+<section class="content" id="care">
+ <div class="section-heading">
+  <div class="eyebrow">YOU DESERVE COMFORT</div>
+  <h2>Let's Make You Comfortable 🧸</h2>
+  <p>Small things that may make difficult days easier.</p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <div class="emoji">🔥</div>
+   <h3>Warmth</h3>
+   <p>A warm heating pad on your lower abdomen may help ease cramps.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🛌</div>
+   <h3>Rest</h3>
+   <p>Sleep well and take breaks whenever your body asks for them.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🧦</div>
+   <h3>Cozy Clothes</h3>
+   <p>Wear your favourite comfortable clothes and relax.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">💧</div>
+   <h3>Hydration</h3>
+   <p>Keep your water bottle nearby and sip throughout the day.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🎀</div>
+   <h3>Me Time</h3>
+   <p>Watch your favourite show, listen to music or do something enjoyable.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">💗</div>
+   <h3>Ask for Support</h3>
+   <p>You don't have to handle everything alone. It's okay to ask for help.</p>
+  </div>
+ </div>
+</section>
+
+<!-- EXERCISE -->
+<section class="content" id="exercise">
+ <div class="section-heading">
+  <div class="eyebrow">GENTLE MOVEMENT ONLY</div>
+  <h2>Your Relaxation Corner 🧘‍♀️</h2>
+  <p>Only if you feel comfortable. No pressure, ever.</p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <div class="emoji">🚶‍♀️</div>
+   <h3>Gentle Walking</h3>
+   <p>A relaxed walk around your room or outdoors if you feel up to it.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🌸</div>
+   <h3>Child's Pose</h3>
+   <p>A gentle yoga resting position. Use a pillow for support if needed.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🧘</div>
+   <h3>Deep Breathing</h3>
+   <p>Breathe slowly and relax your shoulders. Take a peaceful moment.</p>
+  </div>
+  <div class="card">
+   <div class="emoji">🌷</div>
+   <h3>Gentle Stretching</h3>
+   <p>Try comfortable, easy stretches without forcing any movement.</p>
+  </div>
+ </div>
+
+ <div class="tip">
+  If you feel tired or uncomfortable, resting is perfectly fine.
+  Stop any movement that makes you feel worse.
+ </div>
+</section>
+
+<!-- MUSIC -->
+<section class="content" id="music">
+ <div class="section-heading">
+  <div class="eyebrow">A LITTLE MUSIC FOR YOUR HEART</div>
+  <h2>Hitishaa's Playlist 🎧</h2>
+  <p>Some songs for a peaceful and happy mood.</p>
+ </div>
+
+ <div class="card">
+  <div class="song">
+   <div class="song-icon">🎵</div>
+   <div class="song-info">
+    <strong>Until I Found You</strong>
+    <small>Stephen Sanchez</small>
+   </div>
+   <a target="_blank" href="https://www.youtube.com/results?search_query=Until+I+Found+You+Stephen+Sanchez">Listen ↗</a>
+  </div>
+
+  <div class="song">
+   <div class="song-icon">💗</div>
+   <div class="song-info">
+    <strong>I Like Me Better</strong>
+    <small>Lauv</small>
+   </div>
+   <a target="_blank" href="https://www.youtube.com/results?search_query=I+Like+Me+Better+Lauv">Listen ↗</a>
+  </div>
+
+  <div class="song">
+   <div class="song-icon">🌙</div>
+   <div class="song-info">
+    <strong>Golden Hour</strong>
+    <small>JVKE</small>
+   </div>
+   <a target="_blank" href="https://www.youtube.com/results?search_query=Golden+Hour+JVKE">Listen ↗</a>
+  </div>
+
+  <div class="song">
+   <div class="song-icon">🌹</div>
+   <div class="song-info">
+    <strong>Heeriye</strong>
+    <small>Jasleen Royal & Arijit Singh</small>
+   </div>
+   <a target="_blank" href="https://www.youtube.com/results?search_query=Heeriye+Jasleen+Royal">Listen ↗</a>
+  </div>
+
+  <div class="song">
+   <div class="song-icon">✨</div>
+   <div class="song-info">
+    <strong>Perfect</strong>
+    <small>Ed Sheeran</small>
+   </div>
+   <a target="_blank" href="https://www.youtube.com/results?search_query=Perfect+Ed+Sheeran">Listen ↗</a>
+  </div>
+ </div>
+</section>
+
+<!-- STRENGTH -->
+<section class="content">
+ <div class="section-heading">
+  <div class="eyebrow">A MESSAGE YOU SHOULD NEVER FORGET</div>
+  <h2>To My Strong Girl 💪🏻</h2>
+ </div>
+
+ <div class="letter" style="text-align:center">
+  <div style="font-size:55px">👑</div>
+  <h2>You Are Stronger Than You Think.</h2>
+  <p>
+   Hitishaa, I hope you know how amazing you are.
+   Even when you have difficult days, you keep being
+   your wonderful self.
+  </p>
+  <p>
+   But remember something: being strong doesn't mean
+   you have to be happy or energetic all the time.
+   You are allowed to rest, feel tired and take care of yourself.
+  </p>
+  <p>
+   Never forget how special you are.
+   I am so proud of you. ❤️
+  </p>
+ </div>
+</section>
+
+<!-- LONG DISTANCE LETTER -->
+<section class="content" id="letter">
+ <div class="section-heading">
+  <div class="eyebrow">FROM MY HEART TO YOURS</div>
+  <h2>A Letter Across The Distance 💌</h2>
+  <p>Something I want you to read whenever you miss me.</p>
+ </div>
+
+ <div class="letter">
+  <h2>My Dearest Hitishaa ❤️</h2>
+
+  <p>Hey, my strong baby girl,</p>
+
+  <p>
+   I know that sometimes distance makes things difficult.
+   I cannot always be physically beside you, bring you
+   your favourite food, or take care of you when you
+   aren't feeling well.
+  </p>
+
+  <p>
+   But I want you to know that distance never makes
+   you less important to me. Even from far away,
+   I care about your happiness, your comfort and
+   every little thing about your day.
+  </p>
+
+  <p>
+   I wish I could sit beside you, hold your hand,
+   make you smile and remind you that everything
+   will be okay.
+  </p>
+
+  <p>
+   You don't need to pretend to be happy around me.
+   If you're tired, tell me. If you're uncomfortable,
+   tell me. If you just want someone to listen,
+   I will always try my best to be there for you.
+  </p>
+
+  <p>
+   And please never forget this:
+   You are not loved only on your happiest days.
+   You are special to me on every ordinary,
+   difficult and beautiful day too.
+  </p>
+
+  <p>
+   I am proud of the girl you are.
+   I am grateful that you are part of my life.
+   And I hope this little website reminds you
+   that someone is always cheering for you.
+  </p>
+
+  <p>
+   Take care of yourself, eat something nice,
+   listen to your favourite songs and get some rest.
+   Your smile means a lot to me.
+  </p>
+
+  <p class="signature">
+   With all my love,<br>
+   Your favourite person ❤️
+  </p>
+ </div>
+
+ <button class="love-button" onclick="showSurprise()">
+  One Last Surprise for You 💝
+ </button>
+
+ <div id="surprise">
+  Hitishaa, no matter how many kilometres
+  separate us, you will always have a special
+  place in my heart. ❤️
+  <br><br>
+  I LOVE YOU, MY STRONG BABY GIRL! 🌷
+  <br>
+  <span style="font-size:18px">Forever your biggest supporter. 💗</span>
+ </div>
+</section>
+
+<footer>
+ <div style="font-size:30px">💗 🌙 💗</div>
+ <h3 style="color:#ffacd5">Made Especially For Hitishaa</h3>
+ <p>Because you deserve a little extra love and care.</p>
+ <small>From someone who loves you very much. ❤️</small>
+</footer>
+
+</div>
+
+<script>
+function openWebsite(){
+ document.getElementById('intro').style.display='none';
+ document.getElementById('website').style.display='block';
+ window.scrollTo(0,0);
+}
+
+function showSurprise(){
+ document.getElementById('surprise').style.display='block';
+ document.getElementById('surprise').scrollIntoView({behavior:'smooth'});
+}
+
+setInterval(()=>{
+ const heart=document.createElement('div');
+ heart.className='heart';
+ heart.innerHTML=['💗','💕','❤️','✨','🌸'][Math.floor(Math.random()*5)];
+ heart.style.left=Math.random()*100+'vw';
+ heart.style.fontSize=(15+Math.random()*20)+'px';
+ heart.style.animationDuration=(4+Math.random()*4)+'s';
+ document.body.appendChild(heart);
+ setTimeout(()=>heart.remove(),8000);
+},650);
+</script>
+
+</body>
+</html>
